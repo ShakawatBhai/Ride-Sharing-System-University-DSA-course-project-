@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1699198974 source:f:\shahriar iiuc\3rd sem\dsa\final\final project\triples\main.cpp
+	"Users.h"
+	<bits/stdc++.h>
+
+1699194879 f:\shahriar iiuc\3rd sem\dsa\final\final project\triples\users.h
+	<bits/stdc++.h>
+
+1699199770 source:f:\shahriar iiuc\3rd sem\dsa\final\final project\triples\users.cpp
+	"Users.h"
+	<bits/stdc++.h>
+
